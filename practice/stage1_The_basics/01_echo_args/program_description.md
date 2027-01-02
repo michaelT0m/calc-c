@@ -1,4 +1,4 @@
-1. `echo_args.c`
+### 1. `echo_args.c`
 
 **Aim:** Understand `argc`, `argv` and `main`'s return value.
 
